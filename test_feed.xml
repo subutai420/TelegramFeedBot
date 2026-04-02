@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Testovací obchod</title>
+    <link>https://testovaci-obchod.cz</link>
+    <description>Testovací Google Shopping feed</description>
+
+    <item>
+      <g:id>SKU001</g:id>
+      <title>Běžecké boty Nike Air Max</title>
+      <description>Lehké běžecké boty s vzdušnou podrážkou. Ideální pro každodenní běh.</description>
+      <link>https://testovaci-obchod.cz/boty/nike-air-max</link>
+      <g:image_link>https://testovaci-obchod.cz/images/nike-air-max.jpg</g:image_link>
+      <g:price>2999.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Nike</g:brand>
+      <g:gtin>1234567890001</g:gtin>
+      <g:product_type>Oblečení a obuv > Obuv > Běžecká obuv</g:product_type>
+    </item>
+
+    <item>
+      <g:id>SKU002</g:id>
+      <title>Adidas Ultraboost 22 černé</title>
+      <description>Prémiové běžecké boty s technologií Boost pro maximální tlumení.</description>
+      <link>https://testovaci-obchod.cz/boty/adidas-ultraboost-22</link>
+      <g:image_link>https://testovaci-obchod.cz/images/adidas-ultraboost.jpg</g:image_link>
+      <g:price>3799.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Adidas</g:brand>
+      <g:gtin>1234567890002</g:gtin>
+      <g:product_type>Oblečení a obuv > Obuv > Běžecká obuv</g:product_type>
+    </item>
+
+    <item>
+      <g:id>SKU003</g:id>
+      <title>Puma RS-X tenisky bílé</title>
+      <description><![CDATA[<p>Retro tenisky s moderním designem. <b>Pohodlné</b> pro každodenní nošení.</p>]]></description>
+      <link>https://testovaci-obchod.cz/boty/puma-rsx</link>
+      <g:image_link>https://testovaci-obchod.cz/images/puma-rsx.jpg</g:image_link>
+      <g:price>1899.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Puma</g:brand>
+      <g:product_type>Oblečení a obuv > Obuv > Tenisky</g:product_type>
+    </item>
+
+    <item>
+      <g:id>SKU004</g:id>
+      <title>Zimní bunda Columbia outdoorová</title>
+      <description>Voděodolná zimní bunda s prodyšnou membránou. Vhodná na hory i do města.</description>
+      <link>https://testovaci-obchod.cz/bundy/columbia-zimni</link>
+      <g:image_link>https://testovaci-obchod.cz/images/columbia-bunda.jpg</g:image_link>
+      <g:price>4599.00 CZK</g:price>
+      <g:availability>out_of_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Columbia</g:brand>
+      <g:product_type>Oblečení a obuv > Oblečení > Bundy</g:product_type>
+    </item>
+
+    <item>
+      <g:id>SKU005</g:id>
+      <title>Cyklistická přilba Scott Arx</title>
+      <description>Lehká a bezpečná cyklistická přilba s ventilačním systémem.</description>
+      <link>https://testovaci-obchod.cz/cyklistika/scott-arx</link>
+      <g:image_link>https://testovaci-obchod.cz/images/scott-arx.jpg</g:image_link>
+      <g:price>1299.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Scott</g:brand>
+      <g:product_type>Sport > Cyklistika > Přilby</g:product_type>
+    </item>
+
+    <item>
+      <g:id>SKU006</g:id>
+      <title>Produkt bez obrázku</title>
+      <description>Tento produkt nemá obrázek — testovací případ pro exclude_no_image.</description>
+      <link>https://testovaci-obchod.cz/test/bez-obrazku</link>
+      <g:image_link></g:image_link>
+      <g:price>499.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Test</g:brand>
+    </item>
+
+    <item>
+      <g:id>SKU007</g:id>
+      <title>Produkt s nulovou cenou</title>
+      <description>Tento produkt má nulovou cenu — testovací případ pro exclude_no_price.</description>
+      <link>https://testovaci-obchod.cz/test/nulova-cena</link>
+      <g:image_link>https://testovaci-obchod.cz/images/test.jpg</g:image_link>
+      <g:price>0.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Test</g:brand>
+    </item>
+
+    <item>
+      <g:id>SKU008</g:id>
+      <title>Sportovní batoh Osprey 30L</title>
+      <description>Ergonomický outdoorový batoh s objemem 30 litrů. Voděodolný materiál.</description>
+      <link>https://testovaci-obchod.cz/batohy/osprey-30l</link>
+      <g:image_link>https://testovaci-obchod.cz/images/osprey.jpg</g:image_link>
+      <g:price>2199.00 CZK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Osprey</g:brand>
+      <g:product_type>Sport > Turistika > Batohy</g:product_type>
+    </item>
+
+  </channel>
+</rss>
